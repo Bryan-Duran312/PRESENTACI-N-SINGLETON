@@ -16,7 +16,7 @@ if __name__ == "__main__":
     debug_inicial = config_principal.get_setting('debug_mode')
 
     # 2. Modificación en tiempo de ejecución (Demostración)
-    config_principal.update_setting("language", "en")
+    config_principal.update_setting("language", "es") # error
     config_principal.update_setting("debug_mode", False)
 
     # Captura de datos finales
@@ -130,7 +130,7 @@ if __name__ == "__main__":
             <div class="grid">
                 <div class="card">
                     <h3>Paso 1: Estado Inicial</h3>
-                    <p><strong>Idioma:</strong> {lang_inicial} (Español)</p>
+                    <p><strong>Idioma:</strong> {lang_inicial} (es)</p>
                     <p><strong>Tema Visual:</strong> {theme_inicial}</p>
                     <p><strong>Modo Debug:</strong> <span class="status warning">ACTIVO ({debug_inicial})</span></p>
                 </div>
@@ -138,7 +138,7 @@ if __name__ == "__main__":
                 <div class="card">
                     <h3>Paso 2: Cambio en Caliente</h3>
                     <p>Se modificaron los atributos desde el hilo principal del programa.</p>
-                    <p><strong>Nuevo Idioma:</strong> {lang_final} (Inglés)</p>
+                    <p><strong>Nuevo Idioma:</strong> {lang_final} (en)</p>
                     <p><strong>Modo Debug:</strong> <span class="status success">INACTIVO ({debug_final})</span></p>
                 </div>
 
